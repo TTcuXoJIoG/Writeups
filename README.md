@@ -4,6 +4,9 @@
 
 ## Оглавление
 
+### Standoff365
+- [Standalone](./Standoff365/Standalone/README.md)
+  - [Rawmatex (SQLi → Credential Dump)](./Standoff365/Standalone/Rawmatex/README.md)
 ### HackerLab
 - [Web](./HackerLab/Web/README.md)
   - [PDF-библиотека (LFI)](./HackerLab/Web/pdf-library-lfi/README.md)
