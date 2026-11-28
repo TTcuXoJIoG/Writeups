@@ -1,0 +1,52 @@
+# AI agents
+.agents/
+.agent/
+.claude/
+.codex/
+.cursor/
+.gemini/
+
+# Obsidian
+.obsidian/
+.trash/
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.kdbx
+id_rsa*
+id_ed25519*
+
+# Pentest artifacts
+*.burp
+*.zap
+*.har
+*.pcap
+*.pcapng
+*.ovpn
+*.log
+
+# Private workspace
+private/
+drafts/
+.local/
+.bash_history
+.zsh_history
+
+# Python
+__pycache__/
+.venv/
+
+# Temporary files
+*.bak
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
