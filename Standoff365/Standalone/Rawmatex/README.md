@@ -138,6 +138,7 @@ sqlmap -r raw.txt -D public --tables --batch
 ![Команда sqlmap на перечисление таблиц](images/10-sqlmap-tables-command.png)
 
 Перечислены 7 таблиц:
+
 ![sqlmap: 7 таблиц, включая secret](images/11-sqlmap-seven-tables.png)
 
 Таблица `secret` — явный кандидат на флаг. Дампим:
