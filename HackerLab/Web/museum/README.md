@@ -143,7 +143,7 @@ python3 -m http.server 8000
 
 ![Поле Profile name с fetch-пейлоадом на Collaborator-домен](images/11-profile-fetch-oastify-payload.png)
 
-Через некоторое время во вкладке появляется серия HTTP-взаимодействий с одного и того же IP. В деталях одного из запросов виден заголовок `User-Agent: ... Chrome/145.0.0.0 ... HeadlessChrome`, а также `Origin`/`Referer: http://localhost:5000/`. Это и есть внутренний бот-«администратор», который регулярно открывает профили пользователей и выполнил внедрённый скрипт.
+Через некоторое время во вкладке появляется серия HTTP-взаимодействий с одного и того же IP. В деталях одного из запросов виден заголовок `User-Agent: ... Chrome/145.0.0.0 ... HeadlessChrome`, а также `Origin`/`Referer: http://localhost:5000/`. Это и есть внутренний бот-«администратор», который регулярно открывает профили пользователей.
 
 ![Список интеракций Collaborator и заголовки запроса с User-Agent HeadlessChrome](images/12-burp-collaborator-bot-useragent.png)
 
