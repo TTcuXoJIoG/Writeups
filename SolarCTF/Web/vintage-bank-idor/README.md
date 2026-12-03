@@ -217,7 +217,7 @@ for ord_, name, cell, tok in tokens:
 {
   "cell": 6,
   "owner": "Уточкин С.",
-  "flag": "SOLARCTF{idor_s4fe_d3posit_b0x}"
+  "flag": "SOLARCTF{...}"
 }
 ```
 
